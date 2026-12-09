@@ -1,0 +1,24 @@
+/* This file is the "look". Remove it to see plain HTML. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #fff; color: #1c1e30; line-height: 1.5; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; padding: 16px 20px; background: #1c1e30; }
+nav strong { margin-right: auto; color: #ff7a45; }
+nav a { color: #fff; text-decoration: none; }
+main { max-width: 640px; margin: 0 auto; padding: 20px; }
+img { display: block; width: 100%; border-radius: 16px; margin: 16px 0; }
+.card { background: #fff3d2; border-radius: 16px; padding: 16px; margin: 16px 0; text-align: center; }
+.card strong { font-size: 2rem; display: block; }
+label { display: block; font-weight: 600; margin-top: 14px; }
+input { width: 100%; padding: 12px; font-size: 1rem; border: 2px solid #b4b8c8; border-radius: 10px; }
+button { width: 100%; margin-top: 16px; padding: 14px; font-size: 1rem; font-weight: 700; color: #fff; background: #d6335c; border: 0; border-radius: 30px; }
+footer { text-align: center; padding: 24px; background: #e8eaf3; }
+
+/* Part 3: blog */
+.site-header { padding: 20px; background: #ffe8d6; }
+.site-header h1 { margin: 0; font-size: 1.6rem; }
+.site-header p { margin: 4px 0 0; color: #6a6470; }
+article { border: 2px solid #3c8cff; border-radius: 16px; padding: 16px; margin: 16px 0; }
+article h2 { margin-top: 0; }
+article section { border: 2px solid #b4b8c8; border-radius: 12px; padding: 12px; margin-top: 12px; }
+article section h3 { margin: 0 0 4px; }
+article section p { margin: 0; }
